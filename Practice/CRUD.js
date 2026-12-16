@@ -1,5 +1,5 @@
 let arr=[{id:1,name:"Mansi"},
-    {id:2,name:Priya}
+    {id:2,name:"Priya"}
 ]
 function create(id,name){
     arr.push({id,name});
@@ -23,6 +23,6 @@ create(4,"abc")
 console.log(arr);
 update(1,"sonu")
 console.log(arr);
-update(6)
+
 console.log(arr);
 deleteId(1)
